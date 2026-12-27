@@ -148,6 +148,7 @@ PLA eignet sich nur für Proben, es wird in der Sonne weich.
 |---|---|
 | [light-shield-v3.3mf](models/light-shield-v3.3mf) | **Endversion**, mit Wänden, Infill und Schichthöhe |
 | [light-shield-v3.stl](models/light-shield-v3.stl) | Endversion ohne Einstellungen |
+| [light-shield-v2.3mf](models/light-shield-v2.3mf), [light-shield-v2.stl](models/light-shield-v2.stl) | Vorgängerversion mit 1 mm kürzeren Armen, also 3 mm Abstand zur Wand. Nicht gedruckt, empfohlen ist v3 |
 | [fit-template-v2.stl](models/fit-template-v2.stl) | Schablone in voller Größe, 1,2 mm dünn, zum Prüfen der Passform. Die Arme sind 1 mm kürzer als bei v3 |
 
 ## Lizenz

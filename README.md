@@ -148,6 +148,7 @@ PLA is only suitable for tests because it softens in the sun.
 |---|---|
 | [light-shield-v3.3mf](models/light-shield-v3.3mf) | **Final version**, with walls, infill and layer height |
 | [light-shield-v3.stl](models/light-shield-v3.stl) | Final version without settings |
+| [light-shield-v2.3mf](models/light-shield-v2.3mf), [light-shield-v2.stl](models/light-shield-v2.stl) | Previous version with arms 1 mm shorter, leaving a 3 mm gap to the wall. Not printed, v3 is recommended |
 | [fit-template-v2.stl](models/fit-template-v2.stl) | Full-size template, 1.2 mm thin, to check the fit first. Its arms are 1 mm shorter than v3 |
 
 ## License
