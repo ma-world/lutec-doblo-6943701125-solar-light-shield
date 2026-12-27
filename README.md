@@ -150,6 +150,12 @@ PLA is only suitable for tests because it softens in the sun.
 | [light-shield-v3.stl](models/light-shield-v3.stl) | Final version without settings |
 | [fit-template-v2.stl](models/fit-template-v2.stl) | Full-size template, 1.2 mm thin, to check the fit first. Its arms are 1 mm shorter than v3 |
 
+## License
+
+© 2026 [ma-world](https://github.com/ma-world). Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), see [LICENSE](LICENSE).
+
+You may print, share and adapt the files if you give credit and publish adapted versions under the same license. **Commercial use, such as selling prints, requires my permission.** Please open an issue to ask.
+
 ---
 
 This is a private hobby project and is not affiliated with LUTEC. Build and use it at your own risk.

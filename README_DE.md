@@ -150,6 +150,12 @@ PLA eignet sich nur für Proben, es wird in der Sonne weich.
 | [light-shield-v3.stl](models/light-shield-v3.stl) | Endversion ohne Einstellungen |
 | [fit-template-v2.stl](models/fit-template-v2.stl) | Schablone in voller Größe, 1,2 mm dünn, zum Prüfen der Passform. Die Arme sind 1 mm kürzer als bei v3 |
 
+## Lizenz
+
+© 2026 [ma-world](https://github.com/ma-world). Lizenziert unter [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de), siehe [LICENSE](LICENSE).
+
+Du darfst die Dateien drucken, teilen und anpassen, wenn du mich als Urheber nennst und angepasste Versionen unter derselben Lizenz veröffentlichst. **Gewerbliche Nutzung, zum Beispiel der Verkauf von Drucken, braucht meine Zustimmung.** Anfragen bitte als Issue.
+
 ---
 
 Dies ist ein privates Bastelprojekt ohne Verbindung zu LUTEC. Nachbau und Nutzung auf eigene Gefahr.
