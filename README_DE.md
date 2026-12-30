@@ -85,7 +85,7 @@ Statt eines weiteren schmalen Rings entstand eine 1,2 mm dünne Schablone mit de
 |---|---|
 | ![Montierte Leuchte mit der Blende v3, von links unten gesehen](images/08-mounted-left.jpg) | ![Montierte Leuchte mit der Blende v3, von rechts unten gesehen](images/09-mounted-right.jpg) |
 
-*Die Blende v3 an der Wand. Der Schriftzug auf der Leuchte ist auf diesen Fotos nicht richtig wiedergegeben, es ist eine LUTEC Doblo.*
+*Die Blende v3 an der Wand.*
 
 ![Vier Ansichten des 3D-Modells der Blende auf der Leuchte](images/06-model-v3.png)
 
