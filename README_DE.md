@@ -6,6 +6,8 @@ Deine Solar-Wandleuchte LUTEC Doblo (Art.-Nr. 6943701125) geht im Dunkeln an und
 
 **Druckdatei:** [light-shield-v3.3mf](models/light-shield-v3.3mf) oder [light-shield-v3.stl](models/light-shield-v3.stl)
 
+**Auch auf MakerWorld:** [LUTEC Doblo Solar Light Fix](https://makerworld.com/de/models/3974121-lutec-doblo-solar-light-fix-shield-6943701125)
+
 | | |
 |---|---|
 | Leuchte | LUTEC Doblo, Art.-Nr. 6943701125, LED 12 W, IP44, Akku 3,7 V / 1500 mAh |

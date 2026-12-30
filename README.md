@@ -6,6 +6,8 @@ Does your LUTEC Doblo solar wall light (item no. 6943701125) turn on in the dark
 
 **Print file:** [light-shield-v3.3mf](models/light-shield-v3.3mf) or [light-shield-v3.stl](models/light-shield-v3.stl)
 
+**Also on MakerWorld:** [LUTEC Doblo Solar Light Fix](https://makerworld.com/en/models/3974121-lutec-doblo-solar-light-fix-shield-6943701125)
+
 | | |
 |---|---|
 | Light | LUTEC Doblo, item no. 6943701125, 12 W LED, IP44, 3.7 V / 1500 mAh battery |
