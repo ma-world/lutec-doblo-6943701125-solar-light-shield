@@ -79,6 +79,14 @@ Instead of another narrow ring, the next test was a 1.2 mm thin template with th
 
 **Result:** printed on the X1C in Bambu ASA, fits and works perfectly. The light stays on.
 
+![Mounted light with the dark v3 shield, seen from the front and below](images/07-mounted-front.jpg)
+
+| | |
+|---|---|
+| ![Mounted light with the v3 shield, seen from below left](images/08-mounted-left.jpg) | ![Mounted light with the v3 shield, seen from below right](images/09-mounted-right.jpg) |
+
+*The v3 shield on the wall. The lettering on the light is not reproduced correctly in these photos; it is a LUTEC Doblo.*
+
 ![Four views of the 3D model of the shield on the light](images/06-model-v3.png)
 
 | Feature | Value |
