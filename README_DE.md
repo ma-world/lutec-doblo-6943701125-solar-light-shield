@@ -97,7 +97,7 @@ Statt eines weiteren schmalen Rings entstand eine 1,2 mm dünne Schablone mit de
 | Schirmbreite | 46 mm vorne und seitlich |
 | Abstand zur Wand | 2 mm (vorher 3 mm) |
 | Dünnste Wand | 1,4 mm |
-| Gewicht | etwa 48 g ASA |
+| Gewicht | etwa 58 g ASA |
 
 **Konstruktion**
 

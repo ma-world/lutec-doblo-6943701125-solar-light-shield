@@ -97,7 +97,7 @@ Instead of another narrow ring, the next test was a 1.2 mm thin template with th
 | Brim width | 46 mm at the front and sides |
 | Gap to the wall | 2 mm (previously 3 mm) |
 | Thinnest wall | 1.4 mm |
-| Weight | about 48 g of ASA |
+| Weight | about 58 g of ASA |
 
 **Design**
 
